@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-accent="ember">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f2ea" />
+    <meta
+      name="description"
+      content="Vireo is the AI-first graphic design studio. Turn a sentence into a stunning design, edit anything on the canvas, and export in seconds."
+    />
+    <title>Vireo — Design at the speed of thought</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      /* Apply the saved theme before first paint so dark/aurora visitors never see a light flash. */
+      (function () {
+        try {
+          var t = localStorage.getItem('vireo:theme');
+          var a = localStorage.getItem('vireo:accent');
+          if (t === 'light' || t === 'dark' || t === 'aurora') document.documentElement.dataset.theme = t;
+          if (a === 'ember' || a === 'violet' || a === 'mint' || a === 'gold' || a === 'rose') document.documentElement.dataset.accent = a;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@500;700&family=DM+Serif+Display:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
